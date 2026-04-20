@@ -1,0 +1,31 @@
+defaults:
+  - _self_
+  - network
+  - override hydra/hydra_logging: disabled  
+  - override hydra/job_logging: disabled 
+
+camera_info:
+  -
+    name: "front"
+    serial_number: '327122076412'
+    stream_rescale_factor: 3 # 424 * 240
+  - 
+    name: "side"
+    serial_number: "348522076015"
+    stream_rescale_factor: 3
+
+oculus_cam: 1 # First camera
+num_cams: 2
+
+cam_configs:
+  width: 1280
+  height: 720
+  fps: 30
+  # processing_preset: 1 # High accuracy mode
+  processing_preset: 0
+  rotation_angle: 0
+
+hydra:  
+  output_subdir: null  
+  run:  
+    dir: .

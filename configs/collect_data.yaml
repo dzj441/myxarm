@@ -1,0 +1,19 @@
+defaults:
+  - _self_
+  - camera
+  - network
+  - robot: xarm_simple
+  - override hydra/hydra_logging: disabled  
+  - override hydra/job_logging: disabled 
+
+storage_path: /home/fvl/dzj/data2
+# demo_num: 271
+host: ${host_address}
+
+raw_lang:
+  - "Move the lemon into the red cup."
+
+hydra:  
+  output_subdir: null  
+  run:  
+    dir: .
